@@ -1,1 +1,1 @@
-Welcome to the Aurora wiki!
+Click on Binaries on the left.
